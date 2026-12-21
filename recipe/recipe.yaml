@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: fireworks-ai
-  version: "1.2.46"
+  version: "1.2.47"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/43/f6/6e509fdbf2fabc7e7dabe2ae8f3764a5b8ac9259379963af40d0e5c35804/fireworks_ai-${{ version }}.tar.gz
-  sha256: 51d5e5ed57ddcbe29b2a215b000c661f4797f05588f132f7dab41db3c4575c51
+  url: https://files.pythonhosted.org/packages/0c/6d/fa2e5bb7e08813b6e075edcb31cf464600b82db1eba18122f80bd7b6ec80/fireworks_ai-${{ version }}.tar.gz
+  sha256: df0ce44ee64aee1378d2a6cfd01ea26c62c8672ccc2a68d539329d0542319a71
 
 build:
   number: 0
